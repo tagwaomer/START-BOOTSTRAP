@@ -52,3 +52,17 @@ body {
     font-size: 15px;
     text-decoration: none;
 }
+@media (max-width: 768px) {
+    .header_container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+}
